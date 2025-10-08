@@ -5,7 +5,7 @@ function layout({ children }: { children: React.ReactNode }) {
   return (
     <>
       <Navbar />
-      <div>{children}</div>
+      <div className="mt-[10dvh]">{children}</div>
       <Footer />
     </>
   );

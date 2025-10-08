@@ -1,12 +1,6 @@
-import { Home } from "lucide-react";
+import { NAVLINKS } from "@/constants/navigation";
 import Link from "next/link";
-const NAVLINKS = [
-  { lable: "Youtube", href: "/youtube", Icon: Home },
-  { lable: "Facebook", href: "/facebook", Icon: Home },
-  { lable: "Instagram", href: "/instagram", Icon: Home },
-  { lable: "Tiktok", href: "/tiktok", Icon: Home },
-  { lable: "WhatsApp", href: "/whatsapp", Icon: Home },
-];
+
 
 function Navlinks() {
   return (
