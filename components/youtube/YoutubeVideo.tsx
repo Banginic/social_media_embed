@@ -6,7 +6,7 @@ function YoutubeVideo() {
       <div className="w-4/5 max-w-130 bg-gray-950 border border-gray-800 mx-auto rounded overflow-hidden">
         <iframe
           className="w-full size-72"
-          src="https://www.youtube.com/embed/Xwpi0ITkL3U?si=3Uz4FD4ouZi3QUQd"
+          src="https://www.youtube.com/embed/rALUSUf79xk?si=6iX-BDYa_uh6p7-r"
           title="YouTube video"
           frameBorder={0}
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
